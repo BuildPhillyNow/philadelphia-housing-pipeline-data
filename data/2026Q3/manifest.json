@@ -1,0 +1,48 @@
+{
+  "dataset": "Philadelphia Housing Pipeline",
+  "publisher": "Build Philly Now",
+  "edition": "2026Q3",
+  "title": "Third quarter 2026",
+  "pull_date": "2026-11-04",
+  "license": "CC-BY-4.0",
+  "credit": "Data from Build Philly Now (buildphillynow.org), CC BY 4.0.",
+  "hud_credit": "Source: HUD LIHTC Database, retrieved 2026-11-05. HUD does not endorse this report.",
+  "code_commit": "1e66e006",
+  "files": {
+    "districts.csv": {
+      "sha256": "2a785cfd3799a21d814a2cbba47501e21f20ce4440cf2700f59e6113d80b5c43",
+      "bytes": 1256571,
+      "rows": 7872
+    },
+    "districts_wide.csv": {
+      "sha256": "851273ab19e1bad4e58c0518566b4548cf10a5903ccb6e513cfa542230cb63ba",
+      "bytes": 87097,
+      "rows": 651
+    },
+    "buildings.csv": {
+      "sha256": "6a63f647ed0b95244e24e28f559950327484d7f75244f0653d3058176a4a96f4",
+      "bytes": 3345123,
+      "rows": 16915
+    },
+    "neighborhoods.csv": {
+      "sha256": "770229e8cd32229b2f4ffbb560061dd3ebfc357c327cd028209226a58e04ccd0",
+      "bytes": 3743,
+      "rows": 147
+    },
+    "projects.csv": {
+      "sha256": "325cc7ed3c1ebfffa1e9b06a9863db3a0c4a291eda92353acfe05867171ced1a",
+      "bytes": 713871,
+      "rows": 12095
+    },
+    "metrics_dictionary.csv": {
+      "sha256": "85500e10565c88ec8c599d36ad03c2cc205110ccf0a918bc066c211c41750ba5",
+      "bytes": 33982,
+      "rows": 192
+    },
+    "restatements.csv": {
+      "sha256": "7fa6ec837e56deeea77ca1abcee4889330d465fb0d826d4d4416f9b67cdbb479",
+      "bytes": 167,
+      "rows": 1
+    }
+  }
+}

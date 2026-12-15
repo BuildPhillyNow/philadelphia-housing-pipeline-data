@@ -1,0 +1,148 @@
+district,neighborhood,homes_permitted_2026Q3,homes_permitted_past_4_quarters,buildings_permitted_past_4_quarters,homes_completed_past_4_quarters
+1,Fishtown - Lower Kensington,176,240,56,72
+1,Northern Liberties,0,194,2,730
+1,Richmond,5,182,37,150
+1,East Passyunk,0,32,9,7
+1,East Kensington,4,31,11,82
+1,Lower Moyamensing,6,8,8,3
+1,Queen Village,4,5,5,3
+1,Passyunk Square,3,4,2,9
+1,Bella Vista,3,3,2,1
+1,Whitman,2,3,3,8
+1,Pennsport,0,2,2,5
+1,Dickinson Narrows,0,1,1,8
+1,Greenwich,1,1,1,5
+1,Hawthorne,0,1,1,2
+1,Riverfront,1,1,1,238
+1,Society Hill,0,1,1,0
+1,Washington Square West,0,1,1,6
+1,(no neighborhood),0,0,0,2
+1,Callowhill,0,0,0,149
+1,Old City,0,0,0,14
+2,Rittenhouse,0,124,4,6
+2,Grays Ferry,39,79,35,60
+2,Point Breeze,8,50,45,71
+2,Graduate Hospital,8,18,10,266
+2,West Passyunk,3,11,7,8
+2,Fitler Square,4,10,5,1
+2,Eastwick,7,7,1,2
+2,Industrial,0,4,4,1
+2,Girard Estates,1,3,3,1
+2,Hawthorne,0,3,3,8
+2,Packer Park,1,3,2,0
+2,Paschall,0,3,1,0
+2,Stadium District,0,2,2,2
+2,Newbold,0,1,1,1
+3,West Powelton,0,188,7,13
+3,Garden Court,170,170,1,0
+3,Belmont,10,83,19,88
+3,Mantua,14,50,22,111
+3,Haverford North,20,33,5,20
+3,East Parkside,0,32,11,18
+3,Spruce Hill,0,25,2,1
+3,Mill Creek,0,16,6,6
+3,Haddington,0,15,4,31
+3,Cobbs Creek,2,13,6,49
+3,Cedar Park,3,6,2,6
+3,Walnut Hill,0,5,1,0
+3,Dunlap,0,3,1,4
+3,Southwest Schuylkill,1,2,2,7
+3,Industrial,0,0,0,1
+3,Kingsessing,0,0,0,65
+3,Powelton,0,0,0,4
+3,University City,0,0,0,281
+4,Overbrook,1,84,4,66
+4,Manayunk,3,40,12,7
+4,Wynnefield Heights,35,35,18,51
+4,Brewerytown,0,20,1,0
+4,Carroll Park,5,17,4,15
+4,Dearnley Park,0,12,12,0
+4,Wissahickon,0,11,3,1
+4,Haddington,2,9,2,39
+4,Wynnefield,1,5,3,100
+4,Allegheny West,0,3,3,30
+4,East Park,0,3,3,2
+4,Roxborough,0,3,3,107
+4,West Park,1,2,2,1
+4,Germany Hill,0,1,1,10
+4,Tioga,1,1,1,0
+4,Upper Roxborough,1,1,1,40
+4,West Parkside,1,1,1,0
+4,Blue Bell Hill,0,0,0,2
+4,East Falls,0,0,0,1
+5,Hartranft,78,195,95,256
+5,North Central,68,96,16,18
+5,Stanton,12,63,19,34
+5,West Poplar,1,47,47,304
+5,Francisville,0,43,4,29
+5,Fishtown - Lower Kensington,3,41,12,116
+5,Strawberry Mansion,25,33,8,18
+5,Brewerytown,12,27,25,29
+5,Sharswood,6,10,6,111
+5,Fairmount,3,7,7,1
+5,Hunting Park,0,6,3,18
+5,Spring Garden,2,5,3,3
+5,Ludlow,4,4,2,44
+5,Northern Liberties,0,4,4,1
+5,Logan Square,3,3,1,274
+5,Old Kensington,1,1,1,0
+5,(no neighborhood),0,0,0,14
+5,East Poplar,0,0,0,84
+5,Franklinville,0,0,0,42
+5,Rittenhouse,0,0,0,88
+6,Richmond,0,7,6,11
+6,Holmesburg,0,3,3,15
+6,Pennypack,2,3,3,1
+6,(no neighborhood),0,2,2,1
+6,Harrowgate,0,1,1,3
+6,Rhawnhurst,0,1,1,0
+6,Torresdale,0,1,1,3
+6,Wissinoming,0,1,1,1
+6,Academy Gardens,0,0,0,1
+6,Aston-Woodbridge,0,0,0,2
+6,Bridesburg,0,0,0,8
+6,Mayfair,0,0,0,1
+6,Oxford Circle,0,0,0,1
+6,Tacony,0,0,0,2
+7,West Kensington,11,540,54,202
+7,Frankford,48,184,4,9
+7,Wissinoming,74,76,2,0
+7,Fishtown - Lower Kensington,0,58,10,0
+7,Old Kensington,0,23,5,239
+7,East Kensington,5,10,6,1
+7,Feltonville,0,8,1,0
+7,Fairhill,3,3,1,0
+7,Harrowgate,0,3,1,0
+7,Juniata Park,0,2,1,0
+7,Hunting Park,0,0,0,1
+8,West Mount Airy,3,279,8,85
+8,Tioga,49,139,34,20
+8,East Germantown,5,108,23,9
+8,East Mount Airy,7,84,16,20
+8,Germantown - Morton,2,66,18,0
+8,Germantown - Westside,1,50,2,5
+8,Glenwood,0,43,2,1
+8,Wister,1,24,20,11
+8,Ogontz,18,18,1,0
+8,Southwest Germantown,0,18,7,58
+8,Germantown - Penn Knox,7,7,1,0
+8,Chestnut Hill,0,3,3,30
+8,Logan,0,1,1,0
+8,(no neighborhood),0,0,0,48
+8,Allegheny West,0,0,0,1
+8,Nicetown,0,0,0,1
+8,West Central Germantown,0,0,0,4
+9,Logan,0,5,5,0
+9,West Oak Lane,1,5,5,0
+9,Oxford Circle,2,2,2,0
+9,Cedarbrook,1,1,1,0
+10,Bustleton,0,55,4,5
+10,Franklin Mills,0,1,1,0
+10,Millbrook,0,1,1,1
+10,(no neighborhood),0,0,0,3
+10,Byberry,0,0,0,3
+10,Morrell Park,0,0,0,3
+10,Northeast Phila Airport,0,0,0,1
+10,Parkwood Manor,0,0,0,2
+10,Somerton,0,0,0,3
+10,West Torresdale,0,0,0,4

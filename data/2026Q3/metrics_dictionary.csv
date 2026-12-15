@@ -1,0 +1,193 @@
+metric,methodology_section,unit,periods,notes
+homes on new-construction building permits issued,5.1,homes,2026Q3; trailing 4 quarters; 2019Q1; 2019Q2; 2019Q3; 2019Q4 ...,"FLAG: the city's 2019 permit records run 97% above the Census Building Permits Survey: 9,000 homes on all permits issued (8,921 counting each building once) vs. 4,566; under review | FLAG: the city's 2020 permit records run 70% above the Census Building Permits Survey: 9,616 homes on all permits issued (9,410 counting each building once) vs. 5,665; under review | FLAG: the city's 2022 permit recor"
+new-construction building permits issued,5.1,permits,2026Q3,
+permits with units taken from permit text,5.1,permits,2026Q3,permit records 0 units; count stated in the permit text
+"homes permitted (each building counted once, at its first permit)",,homes,2026Q3; trailing 4 quarters; 2019Q1; 2019Q2; 2019Q3; 2019Q4 ...,"FLAG: the city's 2019 permit records run 97% above the Census Building Permits Survey: 9,000 homes on all permits issued (8,921 counting each building once) vs. 4,566; under review | FLAG: the city's 2020 permit records run 70% above the Census Building Permits Survey: 9,616 homes on all permits issued (9,410 counting each building once) vs. 5,665; under review | FLAG: the city's 2022 permit recor"
+new projects,"5.1, 5.4",projects,2026Q3,projects whose first building was first permitted this quarter
+"homes in new projects, buildings of 1-4 units",5.2,homes,2026Q3; trailing 4 quarters; 2019Q1; 2019Q2; 2019Q3; 2019Q4 ...,
+"homes in new projects, buildings of 5-9 units",5.2,homes,2026Q3; trailing 4 quarters; 2019Q1; 2019Q2; 2019Q3; 2019Q4 ...,
+"homes in new projects, buildings of 10-24 units",5.2,homes,2026Q3; trailing 4 quarters; 2019Q1; 2019Q2; 2019Q3; 2019Q4 ...,
+"homes in new projects, buildings of 25-79 units",5.2,homes,2026Q3; trailing 4 quarters; 2019Q1; 2019Q2; 2019Q3; 2019Q4 ...,
+"homes in new projects, buildings of 80+ units",5.2,homes,2026Q3; trailing 4 quarters; 2019Q1; 2019Q2; 2019Q3; 2019Q4 ...,
+"homes in new projects, buildings of 5+ units",5.2,homes,2026Q3; trailing 4 quarters; 2019Q1; 2019Q2; 2019Q3; 2019Q4 ...,roll-up: Census Building Permits Survey category (sum of the four larger buckets)
+buildings of 80+ homes,5.2,buildings,2026Q3; trailing 4 quarters; past 3 years (2023Q4-2026Q3),"counted once each, at first permit"
+share of homes in buildings of 80+ homes,5.2,share,2026Q3; trailing 4 quarters; past 3 years (2023Q4-2026Q3),"suppressed where fewer than 10 buildings in the period | suppressed where fewer than 10 buildings in the period (here: District 10) | suppressed where fewer than 10 buildings in the period (here: District 6, District 9, District 10)"
+homes in the largest single building,5.2,homes in one building,2026Q3; trailing 4 quarters; past 3 years (2023Q4-2026Q3),the most homes in any one building first permitted in the period (not additive across districts)
+"homes permitted, same period a year earlier",5.1,homes,2026Q3; trailing 4 quarters,"2025Q3; each building counted once, from the same pull | the four quarters ending 2025Q3; each building counted once, from the same pull"
+change in homes permitted vs. a year earlier,5.1,homes,2026Q3; trailing 4 quarters,compared with 2025Q3 | compared with the four quarters ending 2025Q3
+percent change in homes permitted vs. a year earlier,5.1,change,2026Q3; trailing 4 quarters,"compared with 2025Q3; suppressed where fewer than 50 homes a year earlier (here: District 4, District 7, District 8, District 9, District 10) | compared with the four quarters ending 2025Q3; suppressed where fewer than 50 homes a year earlier (here: District 9, District 10)"
+"homes permitted, cumulative by month",5.1,homes,2019-01; 2019-02; 2019-03; 2019-04; 2019-05; 2019-06 ...,"January 1 through the end of month 10; each building counted once, at its first permit | January 1 through the end of month 10; each building counted once, at its first permit; FLAG: the city's 2019 permit records run 97% above the Census Building Permits Survey: 9,000 homes on all permits issued (8,921 counting each building once) vs. 4,566; under review | January 1 through the end of month 10; e"
+"demolition permits, whole building",5.3,permits,2026Q3,homes removed are not recorded; no net figure
+"demolition permits, whole building: residential",5.3,permits,2026Q3,building type from the parcel's OPA category or the permit text; 'type unknown' = OPA already shows vacant land
+"demolition permits, whole building: non-residential",5.3,permits,2026Q3,building type from the parcel's OPA category or the permit text; 'type unknown' = OPA already shows vacant land
+"demolition permits, whole building: type unknown",5.3,permits,2026Q3,building type from the parcel's OPA category or the permit text; 'type unknown' = OPA already shows vacant land
+demolitions completed: City-ordered,5.3,demolitions,2026Q3; trailing 4 quarters; 2019; 2020; 2021; 2022 ...,"L&I demolition register, completed demolitions (tank removals left out); City-ordered = the register's city_demo flag"
+demolitions completed: filed by the owner,5.3,demolitions,2026Q3; trailing 4 quarters; 2019; 2020; 2021; 2022 ...,"L&I demolition register, completed demolitions (tank removals left out); City-ordered = the register's city_demo flag"
+share of demolished lots with a new-building permit within 24 months: City-ordered,,share,completed Oct 2023-Sep 2024,"new building first permitted 12 months before to 24 months after the demolition; same OPA parcel only, so a floor (a lot that was split or merged gets a new number); suppressed where fewer than 10 demolitions"
+share of demolished lots with a new-building permit within 24 months: filed by the owner,,share,completed Oct 2023-Sep 2024,"new building first permitted 12 months before to 24 months after the demolition; same OPA parcel only, so a floor (a lot that was split or merged gets a new number); suppressed where fewer than 10 demolitions"
+homes permitted in buildings of 1-3 stories,5.12,homes,2026Q3; trailing 4 quarters,"each building once, at its first permit; height from the permit's number of stories"
+homes permitted in buildings of 4 stories,5.12,homes,2026Q3; trailing 4 quarters,"each building once, at its first permit; height from the permit's number of stories"
+homes permitted in buildings of 5-6 stories,5.12,homes,2026Q3; trailing 4 quarters,"each building once, at its first permit; height from the permit's number of stories"
+homes permitted in buildings of 7-12 stories,5.12,homes,2026Q3; trailing 4 quarters,"each building once, at its first permit; height from the permit's number of stories"
+homes permitted in buildings of 13+ stories,5.12,homes,2026Q3; trailing 4 quarters,"each building once, at its first permit; height from the permit's number of stories"
+homes permitted in buildings of stories not recorded,5.12,homes,2026Q3; trailing 4 quarters,"each building once, at its first permit; height from the permit's number of stories"
+homes permitted in CA-1 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in CA-2 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in CMX-1 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in CMX-2 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in CMX-2.5 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in CMX-3 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in CMX-4 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in I-2 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in I-3 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in ICMX zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in RM-1 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in RM-3 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in RMX-2 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in RSA-1 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in RSA-2 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in RSA-3 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in RSA-5 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in RSA-6 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in RSD-1 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in RSD-3 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in RTA-1 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in RTA-2 zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in SPCIV zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in SPPOA zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in SPSTA zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes permitted in no zoning district found zoning,,homes,trailing 4 quarters,each building once; base zoning district at the building's point as the map is drawn today (overlays not shown)
+homes completed since Census Day 2020: single-family detached,5.14,homes,Apr 2020-Sep 2026,certificate of occupancy; a floor
+homes in buildings of type single-family detached,5.12,homes,ACS 2020-2024,apportioned from block groups
+homes completed since Census Day 2020 as a share of existing homes: single-family detached,5.14,share,Apr 2020-Sep 2026,completions (a floor) / ACS 2020-2024 homes of that type
+homes completed since Census Day 2020: single-family rowhouse or twin,5.14,homes,Apr 2020-Sep 2026,certificate of occupancy; a floor
+homes in buildings of type single-family rowhouse or twin,5.12,homes,ACS 2020-2024,apportioned from block groups
+homes completed since Census Day 2020 as a share of existing homes: single-family rowhouse or twin,5.14,share,Apr 2020-Sep 2026,completions (a floor) / ACS 2020-2024 homes of that type
+homes completed since Census Day 2020: 2-4 homes,5.14,homes,Apr 2020-Sep 2026,certificate of occupancy; a floor
+homes in buildings of type 2-4 homes,5.12,homes,ACS 2020-2024,apportioned from block groups
+homes completed since Census Day 2020 as a share of existing homes: 2-4 homes,5.14,share,Apr 2020-Sep 2026,completions (a floor) / ACS 2020-2024 homes of that type
+homes completed since Census Day 2020: 5-19 homes,5.14,homes,Apr 2020-Sep 2026,certificate of occupancy; a floor
+homes in buildings of type 5-19 homes,5.12,homes,ACS 2020-2024,apportioned from block groups
+homes completed since Census Day 2020 as a share of existing homes: 5-19 homes,5.14,share,Apr 2020-Sep 2026,completions (a floor) / ACS 2020-2024 homes of that type
+homes completed since Census Day 2020: 20+ homes,5.14,homes,Apr 2020-Sep 2026,certificate of occupancy; a floor
+homes in buildings of type 20+ homes,5.12,homes,ACS 2020-2024,apportioned from block groups
+homes completed since Census Day 2020 as a share of existing homes: 20+ homes,5.14,share,Apr 2020-Sep 2026,completions (a floor) / ACS 2020-2024 homes of that type
+"homes completed since Census Day 2020: single-family, type not known",5.14,homes,Apr 2020-Sep 2026,"single-family buildings whose OPA record does not yet say rowhouse, twin or detached"
+first sales of new buildings,,sales,2019; 2020; 2021; 2022; 2023; 2024 ...,"first sale of each building OPA lists as built since 2008; deeds over $25,000; Recorder of Deeds via Carto"
+"median price per square foot, first sale of a new building",,dollars,2019; 2020; 2021; 2022; 2023; 2024 ...,"first sale of each building OPA lists as built since 2008; deeds over $25,000; Recorder of Deeds via Carto; not shown where fewer than 10 sales"
+"median price, first sale of a new building",,dollars,2019; 2020; 2021; 2022; 2023; 2024 ...,"first sale of each building OPA lists as built since 2008; deeds over $25,000; Recorder of Deeds via Carto; not shown where fewer than 10 sales"
+homes completed,5.4,homes,2026Q3,a floor: some finished buildings have no record
+buildings completed,5.4,buildings,2026Q3,a floor: some finished buildings have no record
+homes in new projects (four-quarter cohort),"5.1, 5.4",homes,first permitted 2023Q4-2024Q3,
+"homes in new projects (four-quarter cohort), completed by pull date","5.1, 5.4",homes,first permitted 2023Q4-2024Q3,a floor
+share of homes in new projects (four-quarter cohort) completed by pull date,"5.1, 5.4",share,first permitted 2023Q4-2024Q3,a floor; suppressed where fewer than 10 buildings in the cohort (here: District 9)
+zoning approvals for new housing (four-quarter cohort),5.5,approvals,issued 2023Q4-2024Q3; issued 2022Q4-2023Q3,
+zoning approvals for new housing with a building permit within 24 months,5.5,approvals,issued 2023Q4-2024Q3,
+zoning approvals for new housing with no building permit within 24 months,5.5,approvals,issued 2023Q4-2024Q3,'paper projects'
+share of zoning approvals for new housing with a building permit within 24 months,5.5,share,issued 2023Q4-2024Q3,"suppressed where fewer than 10 approvals in the cohort (here: District 3, District 6, District 9, District 10)"
+share of zoning approvals for new housing with a new-construction building permit within 24 months,5.5,share,issued 2023Q4-2024Q3,"suppressed where fewer than 10 approvals in the cohort (here: District 3, District 6, District 9, District 10)"
+zoning approvals for new housing with a building permit within 36 months,5.5,approvals,issued 2022Q4-2023Q3,
+zoning approvals for new housing with no building permit within 36 months,5.5,approvals,issued 2022Q4-2023Q3,'paper projects'
+share of zoning approvals for new housing with a building permit within 36 months,5.5,share,issued 2022Q4-2023Q3,"suppressed where fewer than 10 approvals in the cohort (here: District 6, District 7, District 9, District 10)"
+Zoning Board housing cases decided: granted,5.6,cases,2026Q3,
+Zoning Board housing cases decided: denied,5.6,cases,2026Q3,
+Zoning Board housing cases decided: withdrawn or dismissed,5.6,cases,2026Q3,
+Zoning Board housing cases decided: outcome not recorded,5.6,cases,2026Q3,
+Zoning Board housing approval rate (granted / granted + denied),5.6,share,trailing 4 quarters,"suppressed where fewer than 10 cases granted or denied; trailing four quarters, because one quarter has few cases per district"
+by-right share of zoning approvals for new housing,5.7,share,trailing 4 quarters,"share of approvals; unit counts on zoning permits are too sparse; suppressed where fewer than 10 approvals (here: District 6, District 9, District 10)"
+by-right share of homes in new-construction permits,5.7,share,trailing 4 quarters,no Zoning Board case on the parcel in the 36 months before the first building permit; suppressed where fewer than 10 buildings (here: District 10)
+"homes permitted per 1,000 residents",5.8,rate,trailing 4 quarters,2020 Census population
+"homes permitted per 1,000 households",5.8,rate,trailing 4 quarters,2020 Census occupied housing units
+"homes permitted per resident, ratio to citywide rate",5.8,ratio,trailing 4 quarters,
+"homes permitted per 1,000 residents per year, past 3 years",5.8,rate,past 3 years (2023Q4-2026Q3),2020 Census population; yearly average
+homes in DHCD-funded projects completed (all units),5.9,homes,FY2026,"City DHCD Affordable Housing Production; total units, not affordable units (the source has no affordable-unit count)"
+DHCD-funded projects completed,5.9,projects,FY2026,City DHCD Affordable Housing Production
+DHCD-funded projects under construction (as of pull date),5.9,homes,pull date,total units; City DHCD Affordable Housing Production
+low-income homes in HUD LIHTC properties placed in service,5.9,homes,2019; 2020; 2021; 2022; 2023; 2024,"HUD LIHTC database, release covering placed-in-service years through 2024 | HUD LIHTC database, release covering placed-in-service years through 2024; INCOMPLETE: HUD's newest years grow in later releases | Source: HUD LIHTC Database, retrieved 2026-11-05. HUD does not endorse this report."
+"low-income homes in HUD LIHTC properties placed in service, new construction",5.9,homes,2019; 2020; 2021; 2022; 2023; 2024,"HUD LIHTC database, release covering placed-in-service years through 2024; HUD construction type 1 or 3 (new, or new plus rehab) | HUD LIHTC database, release covering placed-in-service years through 2024; INCOMPLETE: HUD's newest years grow in later releases; HUD construction type 1 or 3 (new, or new plus rehab) | Source: HUD LIHTC Database, retrieved 2026-11-05. HUD does not endorse this report."
+all homes in HUD LIHTC properties placed in service,5.9,homes,2019; 2020; 2021; 2022; 2023; 2024,"HUD LIHTC database, release covering placed-in-service years through 2024 | HUD LIHTC database, release covering placed-in-service years through 2024; INCOMPLETE: HUD's newest years grow in later releases | Source: HUD LIHTC Database, retrieved 2026-11-05. HUD does not endorse this report."
+HUD LIHTC properties placed in service,5.9,projects,2019; 2020; 2021; 2022; 2023; 2024,"HUD LIHTC database, release covering placed-in-service years through 2024 | HUD LIHTC database, release covering placed-in-service years through 2024; INCOMPLETE: HUD's newest years grow in later releases | Source: HUD LIHTC Database, retrieved 2026-11-05. HUD does not endorse this report."
+"low-income homes in HUD LIHTC properties, placed-in-service year not confirmed",5.9,homes,pull date,"HUD LIHTC database, release covering placed-in-service years through 2024; HUD codes 8888/9999, any year; context only | Source: HUD LIHTC Database, retrieved 2026-11-05. HUD does not endorse this report."
+Turn the Key: homes on Land Bank land conveyed to the developer,5.9,homes,2019; 2020; 2021; 2022; 2023; 2024 ...,"Land Bank Watch project spine (snapshot 2026-11-05), projects labeled Turn the Key; permits matched to conveyed lots by OPA account, so lots later split under new accounts are missed (a floor)"
+Turn the Key: homes on building permits on conveyed lots,5.9,homes,2019; 2020; 2021; 2022; 2023; 2024 ...,"Land Bank Watch project spine (snapshot 2026-11-05), projects labeled Turn the Key; permits matched to conveyed lots by OPA account, so lots later split under new accounts are missed (a floor)"
+Turn the Key: homes sold to buyers (keys delivered),5.9,homes,pull date,GAP: not yet measured; see GAPS.md
+PHFA 9% tax credit applications: projects,,projects,2021 round; 2022 round; 2024 round; 2025 round,"PHFA 9% LIHTC lists (transcribed and checked, sources/phfa_lihtc_philadelphia.csv); placed by street address"
+PHFA 9% tax credit applications: homes (total units),,homes,2021 round; 2022 round; 2024 round; 2025 round,"PHFA 9% LIHTC lists (transcribed and checked, sources/phfa_lihtc_philadelphia.csv); placed by street address"
+PHFA 9% tax credit applications: low-income homes,5.12,homes,2021 round; 2022 round; 2024 round; 2025 round,"GAP: this list does not print low-income units | PHFA 9% LIHTC lists (transcribed and checked, sources/phfa_lihtc_philadelphia.csv); placed by street address"
+PHFA 9% tax credit awards: projects,,projects,2021 round; 2022 round; 2024 round; 2025 round,"PHFA 9% LIHTC lists (transcribed and checked, sources/phfa_lihtc_philadelphia.csv); placed by street address"
+PHFA 9% tax credit awards: homes (total units),,homes,2021 round; 2022 round; 2024 round; 2025 round,"PHFA 9% LIHTC lists (transcribed and checked, sources/phfa_lihtc_philadelphia.csv); placed by street address"
+PHFA 9% tax credit awards: low-income homes,5.12,homes,2021 round; 2022 round; 2024 round; 2025 round,"GAP: this list does not print low-income units | PHFA 9% LIHTC lists (transcribed and checked, sources/phfa_lihtc_philadelphia.csv); placed by street address"
+Mixed Income Housing: affordable homes completed,5.9,homes,2021; 2022; 2023; 2024; 2025,"DPD Mixed Income Housing Programs report 2025 (published August 2026; transcribed and checked, sources/mih_projects_2025.csv); placed on current district lines by address; dated by the start of the affordability period"
+"Mixed Income Housing: affordable homes completed, all years (since 2017)",5.9,homes,as of 2025,"DPD Mixed Income Housing Programs report 2025 (published August 2026; transcribed and checked, sources/mih_projects_2025.csv); placed on current district lines by address"
+"Mixed Income Housing: affordable homes permitted, not yet built",5.9,homes,as of 2025,"DPD Mixed Income Housing Programs report 2025 (published August 2026; transcribed and checked, sources/mih_projects_2025.csv); placed on current district lines by address; expected units at building permit"
+Mixed Income Housing: payments in lieu of affordable homes,5.9,dollars,2025,"DPD Mixed Income Housing Programs report 2025 (published August 2026; transcribed and checked, sources/mih_projects_2025.csv); placed on current district lines by address; payments create no homes on site"
+"Land Bank affordable-housing sales approved, not yet closed: lots",,properties,"as of October 15, 2026","Land Bank Watch (data as of October 15, 2026); Board-approved sales for affordable housing (all programs) not yet closed; counted in lots"
+"Land Bank affordable-housing sales approved, waiting on City Council: lots",,properties,"as of October 15, 2026","Land Bank Watch (data as of October 15, 2026); Board-approved sales for affordable housing (all programs) not yet closed; counted in lots"
+renter households paying 30%+ of income on rent,5.12,share,ACS 2020-2024; ACS 2015-2019,apportioned from block groups
+renter households paying 50%+ of income on rent,5.12,share,ACS 2020-2024; ACS 2015-2019,apportioned from block groups
+renter households,5.10,households,ACS 2020-2024; ACS 2015-2019,apportioned from block groups
+owner households,5.10,households,ACS 2020-2024; ACS 2015-2019,apportioned from block groups
+median gross rent (2024 dollars),5.10,dollars,ACS 2020-2024; ACS 2015-2019,approximated from the apportioned rent distribution (no margin computed)
+median home value (2024 dollars),5.10,dollars,ACS 2020-2024; ACS 2015-2019,approximated from the apportioned value distribution (no margin computed)
+residents,5.12,people,2020 Census,"2020 Census, summed from blocks"
+homes (housing units),5.12,homes,2020 Census,"2020 Census, summed from blocks"
+occupied homes (households),5.12,households,2020 Census,"2020 Census, summed from blocks"
+median household income,5.12,dollars,ACS 2020-2024,apportioned from block groups; approximated from the apportioned income distribution (no margin computed)
+share of homes vacant,5.12,share,ACS 2020-2024,apportioned from block groups
+share of occupied homes owner-occupied,5.13,share,ACS 2020-2024,apportioned from block groups
+households with no car,5.12,share,ACS 2020-2024,apportioned from block groups
+owner households paying 30%+ of income on housing costs,5.12,share,ACS 2020-2024,apportioned from block groups
+owner households paying 50%+ of income on housing costs,5.12,share,ACS 2020-2024,apportioned from block groups
+"share of homes in buildings of 1 unit (rowhouse, twin or detached)",5.12,share,ACS 2020-2024,apportioned from block groups
+share of homes in buildings of 2-4 units,5.12,share,ACS 2020-2024,apportioned from block groups
+share of homes in buildings of 5-19 units,5.12,share,ACS 2020-2024,apportioned from block groups
+share of homes in buildings of 20+ units,5.12,share,ACS 2020-2024,apportioned from block groups
+share of workers who drive alone,5.12,share,ACS 2020-2024,apportioned from block groups by population
+share of workers who take transit,5.12,share,ACS 2020-2024,apportioned from block groups by population
+share of workers who walk or bike,5.12,share,ACS 2020-2024,apportioned from block groups by population
+share of workers who work from home,5.12,share,ACS 2020-2024,apportioned from block groups by population
+properties (all OPA records),5.13,properties,pull date,OPA property assessments; each property placed by its own point
+properties: single-family homes (incl. condo units),5.13,properties,pull date,OPA property assessments; each property placed by its own point
+properties: small multifamily buildings (OPA 'multi family'),5.13,properties,pull date,OPA property assessments; each property placed by its own point
+properties: apartment buildings (5+ units),5.2,properties,pull date,OPA property assessments; each property placed by its own point
+properties: mixed-use buildings,5.13,properties,pull date,OPA property assessments; each property placed by its own point
+properties: commercial and industrial properties,5.13,properties,pull date,OPA property assessments; each property placed by its own point
+properties: vacant land,5.13,properties,pull date,OPA property assessments; each property placed by its own point
+"single-family property tax bill, with homestead: 25th percentile",5.13,dollars,2026,estimated 2026 bill = OPA taxable value x 1.3998%; before payment programs OPA does not record
+"single-family property tax bill, with homestead: median",5.13,dollars,2026,estimated 2026 bill = OPA taxable value x 1.3998%; before payment programs OPA does not record
+"single-family property tax bill, with homestead: 75th percentile",5.13,dollars,2026,estimated 2026 bill = OPA taxable value x 1.3998%; before payment programs OPA does not record
+"single-family property tax bill, without homestead: 25th percentile",5.13,dollars,2026,estimated 2026 bill = OPA taxable value x 1.3998%; before payment programs OPA does not record
+"single-family property tax bill, without homestead: median",5.13,dollars,2026,estimated 2026 bill = OPA taxable value x 1.3998%; before payment programs OPA does not record
+"single-family property tax bill, without homestead: 75th percentile",5.13,dollars,2026,estimated 2026 bill = OPA taxable value x 1.3998%; before payment programs OPA does not record
+homes with the homestead exemption,5.13,properties,pull date,"OPA homestead exemption ($100,000 of assessed value in 2026); any property type"
+homestead homes with no tax bill (exemption covers the full value),5.13,properties,pull date,"OPA homestead exemption ($100,000 of assessed value in 2026); any property type"
+homestead homes with a reduced bill,5.13,properties,pull date,"OPA homestead exemption ($100,000 of assessed value in 2026); any property type"
+single-family homes that look owner-occupied,5.13,properties,pull date,"ESTIMATE: single-family, owner is a person, tax mail goes to the home, no abatement or other exemption; not a count of eligible owners"
+"single-family homes that look owner-occupied, without the homestead exemption",5.13,properties,pull date,"ESTIMATE: single-family, owner is a person, tax mail goes to the home, no abatement or other exemption; not a count of eligible owners; an upper bound: OPA fills in the property address when an owner sets no mailing address, so rentals owned by people who never set one are included"
+"residents, 2010 Census",5.14,people,2010 Census,Census blocks placed in current districts by each block's internal point (§3)
+"change in residents, 2010 to 2020",5.14,people,2010 to 2020,Census blocks placed in current districts by each block's internal point (§3); exact counts
+"percent change in residents, 2010 to 2020",5.14,change,2010 to 2020,Census blocks placed in current districts by each block's internal point (§3); exact counts
+"homes (housing units), 2010 Census",5.14,homes,2010 Census,Census blocks placed in current districts by each block's internal point (§3)
+"change in homes (housing units), 2010 to 2020",5.14,homes,2010 to 2020,Census blocks placed in current districts by each block's internal point (§3); exact counts
+"percent change in homes (housing units), 2010 to 2020",5.14,change,2010 to 2020,Census blocks placed in current districts by each block's internal point (§3); exact counts
+"households, 2010 Census",5.14,households,2010 Census,Census blocks placed in current districts by each block's internal point (§3)
+"change in households, 2010 to 2020",5.14,households,2010 to 2020,Census blocks placed in current districts by each block's internal point (§3); exact counts
+"percent change in households, 2010 to 2020",5.14,change,2010 to 2020,Census blocks placed in current districts by each block's internal point (§3); exact counts
+"change in households, ACS 2015-2019 to 2020-2024",5.14,households,ACS 2015-2019 to 2020-2024,"apportioned from block groups (§3); survey estimates, 90% margin of error; periods do not overlap"
+"z-score of change in households, ACS 2015-2019 to 2020-2024",5.14,z,ACS 2015-2019 to 2020-2024,ACS handbook significance test: |z| over 1.645 = the change is distinguishable from zero at 90% confidence
+"percent change in households, ACS 2015-2019 to 2020-2024",5.14,change,ACS 2015-2019 to 2020-2024,"apportioned from block groups (§3); survey estimates, 90% margin of error; periods do not overlap"
+"change in owner households, ACS 2015-2019 to 2020-2024",5.14,households,ACS 2015-2019 to 2020-2024,"apportioned from block groups (§3); survey estimates, 90% margin of error; periods do not overlap"
+"z-score of change in owner households, ACS 2015-2019 to 2020-2024",5.14,z,ACS 2015-2019 to 2020-2024,ACS handbook significance test: |z| over 1.645 = the change is distinguishable from zero at 90% confidence
+"percent change in owner households, ACS 2015-2019 to 2020-2024",5.14,change,ACS 2015-2019 to 2020-2024,"apportioned from block groups (§3); survey estimates, 90% margin of error; periods do not overlap"
+"change in renter households, ACS 2015-2019 to 2020-2024",5.14,households,ACS 2015-2019 to 2020-2024,"apportioned from block groups (§3); survey estimates, 90% margin of error; periods do not overlap"
+"z-score of change in renter households, ACS 2015-2019 to 2020-2024",5.14,z,ACS 2015-2019 to 2020-2024,ACS handbook significance test: |z| over 1.645 = the change is distinguishable from zero at 90% confidence
+"percent change in renter households, ACS 2015-2019 to 2020-2024",5.14,change,ACS 2015-2019 to 2020-2024,"apportioned from block groups (§3); survey estimates, 90% margin of error; periods do not overlap"
+share of census tracts where the ACS household change is unreliable,,share,ACS 2015-2019 to 2020-2024,"363 census tracts in both periods (tract lines changed in 2020); a check, not a published measure"
+census tracts in both ACS periods,,tracts,ACS 2015-2019 to 2020-2024,"363 census tracts in both periods (tract lines changed in 2020); a check, not a published measure"
+"homes (housing units), 2020 Census",5.14,homes,2020 Census,exact count (§5.12)
+homes completed since Census Day 2020,5.14,homes,"April 2020 to November 4, 2026","certificate of occupancy, or permit closed after final inspection, from April 1, 2020; a floor (§5.4)"
+"homes removed by demolition since Census Day 2020, as recorded",5.14,homes,"April 2020 to November 4, 2026",ONLY the units L&I recorded on whole-building demolition permits; a floor on homes removed (§5.3)
+whole-building demolition permits since Census Day 2020 with no homes recorded,5.14,permits,"April 2020 to November 4, 2026",the permits the subtraction above cannot see; not estimated
+estimated homes (housing units) now,5.14,homes,"April 2020 to November 4, 2026","ESTIMATE: 2020 Census homes + completions since April 1, 2020 - recorded demolition homes; completions are a floor and recorded demolition homes are a floor on removals, so the errors run in opposite directions; conversions, subdivisions and mergers are not counted"
+estimated percent change in homes since the 2020 Census,5.14,change,"April 2020 to November 4, 2026",ESTIMATE; see estimated homes
+"homes (housing units), ACS 2020-2024",5.14,homes,ACS 2020-2024,"apportioned from block groups (§3); survey estimate centered on 2022, a check on the estimate above"

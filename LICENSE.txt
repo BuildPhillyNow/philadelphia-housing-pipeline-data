@@ -1,0 +1,12 @@
+Philadelphia Housing Pipeline open data
+Copyright Build Philly Now.
+
+The data files in this folder are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Full license: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Credit: "Data from Build Philly Now (buildphillynow.org), CC BY 4.0."
+
+Measures drawn from HUD's Low-Income Housing Tax Credit database also carry the credit
+"Source: HUD LIHTC Database" with the retrieval date given in metrics_dictionary.csv. HUD does not endorse this report.
+
+The Build Philly Now name and logos are not licensed for reuse.
